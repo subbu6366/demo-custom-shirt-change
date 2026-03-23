@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simpleProductPage</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/25f224f58a.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class = "p-5 bg-container">
+        <div class = "container">
+            <div class = "row">
+                <h1 class = "col-12 heading text-center mb-5">Custom Your T-Shirt</h1>
+                <div class = "shadow mt-3 tshirt-container col-12 col-md-5 text-center p-4">
+                    <svg id="shirtSvg" class="shirt-svg" viewBox="0 0 400 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                        <filter id="softShadow">
+                            <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#1A1A18" flood-opacity=".15"/>
+                        </filter>
+                        </defs>
+                        <!-- body -->
+                        <path id="shirtBody" filter="url(#softShadow)"
+                        d="M100 80 L50 160 L100 170 L100 380 Q100 390 110 390 L290 390 Q300 390 300 380 L300 170 L350 160 L300 80 Q270 60 240 55 Q220 100 200 100 Q180 100 160 55 Q130 60 100 80Z"
+                        fill="#E8E2D5"/>
+                        <!-- collar shading -->
+                        <path id="shirtCollar"
+                        d="M160 55 Q180 100 200 100 Q220 100 240 55"
+                        stroke="#C8C0AC" stroke-width="2" fill="none" stroke-linecap="round"/>
+                        <!-- sleeve left -->
+                        <path id="shirtSleeveL"
+                        d="M100 80 L50 160 L100 170 L100 110Z"
+                        fill="#DDD7C8"/>
+                        <!-- sleeve right -->
+                        <path id="shirtSleeveR"
+                        d="M300 80 L350 160 L300 170 L300 110Z"
+                        fill="#DDD7C8"/>
+                        <!-- subtle texture lines -->
+                        <path d="M130 200 Q200 195 270 200" stroke="#1A1A18" stroke-opacity=".04" stroke-width="1" fill="none"/>
+                        <path d="M125 240 Q200 235 275 240" stroke="#1A1A18" stroke-opacity=".04" stroke-width="1" fill="none"/>
+                        <path d="M120 280 Q200 275 280 280" stroke="#1A1A18" stroke-opacity=".04" stroke-width="1" fill="none"/>
+                        <path d="M118 320 Q200 315 282 320" stroke="#1A1A18" stroke-opacity=".04" stroke-width="1" fill="none"/>
+                    </svg>
+                    <div class="shirt-text-overlay" id="textOverlay">
+                        <span class="overlay-main" id="overlayMain">YOUR TEXT</span>
+                        <span class="overlay-sub" id="overlaySub">your sub Text</span>
+                    </div>   
+                </div>
+                <div class = "col-12 col-md-2 d-flex flex-column justify-content-center ml-auto text-center">
+                    <i class="fa-solid fa-arrow-right-arrow-left custom-arrow d-none d-md-block"></i>    
+                </div>
+                <div class = "col-12 col-md-5 ml-auto mt-4 shadow text-container pt-5 pb-5">
+                    <div class = "mb-3">
+                        <label for = "typeMainText" class = "label-text">Main Text</label>
+                        <input type = "text" class = "form-control" id = "typeMainText" />
+                    </div>
+                    <div class = "mb-3">
+                        <label for = "typeSubText" class = "label-text">Sub Text</label>
+                        <input type = "text" class = "form-control" id = "typeSubText">
+                    </div>
+                    <h1 class = "change-font">change Font</h1>
+                    <div class = "text-left mt-3">
+                        <button id = "sanserifBtn">sanserif</button>
+                        <button id = "monospaceBtn">monospace</button>
+                        <button id = "cursiveBtn">cursive</button>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

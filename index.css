@@ -1,0 +1,124 @@
+.bg-container{
+    background-color: #f5f5f5;
+    height: 100%;
+}
+
+.heading{
+    font-family: Roboto;
+    font-size: 28px;
+    font-weight: 600;
+    color: #000000;
+}
+
+.tshirt-container{
+    border-radius: 20px;
+    background-color: #ffffff;
+    
+}
+
+.your-text-heading{
+    padding: 0px;
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 500;
+    color: black;
+}
+
+.shirt-text-overlay {
+    position: absolute;
+    top: 40%;
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    width: 60%;
+    text-align: center;
+    pointer-events: none;
+    transition: all .25s ease;
+    display: flex;
+    flex-direction: column;
+    gap: .3em;
+  }
+ 
+  .overlay-main {
+    font-family: Roboto;
+    font-size: 20px;
+    letter-spacing: 2px;
+  }
+ 
+  .overlay-sub {
+    font-family: sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .text-container{
+    background-image:linear-gradient(#90aa668c,#b9b5a6b9);
+    border-radius: 20px;
+  }
+
+  .custom-arrow{
+    font-size: 800%;
+    
+  }
+
+  #sanserifBtn{
+    background-color: transparent;
+    border-color: #000000;
+    color: black;
+    height: 46px;
+    width: 136px;
+    border-radius:6px;
+    border-width: 2px;
+    border-style: solid;
+    font-weight: 500;
+    font-size: 16px;
+    font-family: sans-serif;
+  }
+
+   #monospaceBtn{
+    background-color: transparent;
+    border-color: #000000;
+    color: black;
+    height: 46px;
+    width: 136px;
+    border-radius:6px;
+    border-width: 2px;
+    border-style: solid;
+    font-weight: 500;
+    font-size: 16px;
+    font-family: monospace;
+  }
+
+   #cursiveBtn{
+    background-color: transparent;
+    border-color: #000000;
+    color: black;
+    height: 46px;
+    width: 136px;
+    border-radius:6px;
+    border-width: 2px;
+    border-style: solid;
+    font-weight: 500;
+    font-size: 16px;
+    font-family: cursive;
+  }
+
+  .label-text{
+    font-weight: 500;
+    font-size: 14px;
+    color: black;
+
+  }
+
+  .change-font{
+    font-weight: 500;
+    font-size: 16px;
+    color: rgb(0, 0, 0);
+  }
+
+
+  .buttonClicked{
+    background-color: black;
+    border-color: #000000;
+    color: white;
+  }
